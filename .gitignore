@@ -2,5 +2,6 @@
 /Keyros-frontend/.next
 /Keyros-frontend/node_modules
 /Keyros-frontend/.env
+/frontend/node_modules
 node_modules
 npm-debug.log
